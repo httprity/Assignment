@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.app {
+  display: flex;
+  min-height: 100dvh;
+  background: #f7f7f8;
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+  transition: margin-left 0.3s ease; 
+}
+
+.content--shift {
+  margin-left: 48px; 
+}
+
+
+
+.sidebar {
+  position: sticky;
+  
+  height: 100dvh;
+  background: #fff;
+  border-right: 1px solid #eee;
+  width: 260px;
+  transition: width 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar.closed {
+  width: 72px;
+}
+
+.sidebar__top {
+display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+}
+
+.toggle {
+  border: 1px solid #e5e5ea;
+  background: #fff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.profile-mini {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.email {
+  font-size: 12px;
+  color: #666;
+}
+
+
+/* Navigation links */
+.nav {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  gap: 6px;
+}
+
+.nav__link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #222;
+  text-decoration: none;
+}
+
+.nav__link:hover {
+  background: #f0f0f3;
+}
+
+.nav__link.active {
+  background: #eef2ff;
+}
+
+
+/* Page + cards */
+.page h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+
+/* Profile */
+.profile-card {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.profile-photo {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info div {
+  margin-bottom: 6px;
+}
+
+
+/* Pagination */
+.pagination {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  margin: 18px 0;
+}
+
+.pagination button {
+  border: 1px solid #e5e5ea;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background: #111;
+  color: #fff;
+}
+
+.pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
